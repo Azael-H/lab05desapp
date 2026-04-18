@@ -1,0 +1,73 @@
+{
+  "tickets": [
+    {
+      "id": "1e88b74b-cbf5-4909-8a86-ee3d41c383ba",
+      "title": "Prueba correo",
+      "description": "Ver si llega el email",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "d4112b05-45b1-4b51-9a8d-0f5a86e397a1",
+      "title": "Prueba correo",
+      "description": "Ver si llega el email",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "fa4a69d7-85ad-457f-9ce3-386f77d682d6",
+      "title": "Error login",
+      "description": "No deja iniciar sesión",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    },
+    {
+      "id": "51add0c7-0d92-458d-8b84-3822d8b3f3ce",
+      "title": "Error pago",
+      "description": "Falla al procesar tarjeta",
+      "status": "nuevo",
+      "priority": "medium",
+      "assignedUser": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "67a5190a-84f4-44b5-b37a-b20a9d4dfba8",
+      "type": "email",
+      "message": "Nuevo ticket: Problema 1",
+      "status": "pending",
+      "ticketId": "b08ecb1d-c1c3-4adb-947c-e52506b4688a"
+    },
+    {
+      "id": "147db4a4-d66e-4a46-ab4f-26bd47e993f7",
+      "type": "email",
+      "message": "Nuevo ticket: Prueba correo",
+      "status": "pending",
+      "ticketId": "1e88b74b-cbf5-4909-8a86-ee3d41c383ba"
+    },
+    {
+      "id": "e2d7cab6-dacf-4259-b148-e6fd45a5410a",
+      "type": "email",
+      "message": "Nuevo ticket creado: Prueba correo",
+      "status": "pending",
+      "ticketId": "d4112b05-45b1-4b51-9a8d-0f5a86e397a1"
+    },
+    {
+      "id": "bccda6ff-79ea-409e-8479-88ec22b08885",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error login",
+      "status": "pending",
+      "ticketId": "fa4a69d7-85ad-457f-9ce3-386f77d682d6"
+    },
+    {
+      "id": "7d5bb28a-829b-4ba7-acf1-5f6ccfaf94d9",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error pago",
+      "status": "pending",
+      "ticketId": "51add0c7-0d92-458d-8b84-3822d8b3f3ce"
+    }
+  ]
+}
